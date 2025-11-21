@@ -1,0 +1,10 @@
+tidyverse
+DESeq2
+edgeR
+limma
+EnhancedVolcano
+pheatmap
+VennDiagram
+clusterProfiler
+org.Hs.eg.db
+patchwork
